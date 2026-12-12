@@ -351,6 +351,8 @@ strong { color: #fff; }
 .quote blockquote { margin: 0; }
 .quote p { font-family: var(--font-head); font-size: 1.5rem; letter-spacing: 0.02em; margin-bottom: var(--s2); }
 .quote figcaption { color: var(--muted); font-size: 0.9rem; }
+.quote-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s4); }
+.quote-grid .quote p { font-size: 1.15rem; }
 
 /* ===== Buy ===== */
 .buy-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s4); margin-top: var(--s5); }
@@ -406,6 +408,6 @@ strong { color: #fff; }
   .nav-links a { padding: var(--s3); }
   .container { padding: 0 var(--s4); }
   .section { padding: var(--s7) 0; }
-  .fact-grid, .edition-grid, .point-list, .fit-grid { grid-template-columns: 1fr; }
+  .fact-grid, .edition-grid, .point-list, .fit-grid, .quote-grid { grid-template-columns: 1fr; }
   .verdict { flex-direction: column; align-items: flex-start; gap: var(--s2); }
 }
